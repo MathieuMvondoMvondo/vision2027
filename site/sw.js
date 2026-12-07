@@ -5,7 +5,7 @@
 // Ne gère que les requêtes GET de la même origine ; les liens YouTube / Drive ne passent jamais par ici.
 
 // <version-sw> (généré par tools/version-sw.mjs : ne pas modifier à la main)
-const VERSION = 'vision2027-34d1d83a3707';
+const VERSION = 'vision2027-00021a136fc1';
 const FICHIERS = [
   './',
   './app.css',

@@ -36,6 +36,7 @@ try {
   await page.waitForSelector('dialog[open]');
   const dlg = (await page.textContent('dialog[open]')).replace(/\s+/g, ' ');
   verifier('lien court : « Bibliothèque de formation reçue de Ton mentor »', dlg.includes('Bibliothèque de formation reçue de Ton mentor'), dlg.slice(0, 90));
+  verifier('lien court : l’annonce « Réception… » disparaît dès la bibliothèque reçue', !(await page.locator('#annonces').innerText()).includes('Réception'));
   verifier('lien court : clé retirée de l’adresse', (await page.evaluate(() => location.hash)) === '#/formation');
   let e = await stockage();
   verifier('lien court : bibliothèque et source enregistrées (4 modules)', e.formation?.modules?.length === 4 && e.formation.source?.id === source.id && e.formation.source?.cle === source.cle);

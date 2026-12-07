@@ -8,6 +8,7 @@ export function annoncer(texte, { erreur = false, duree = 3600 } = {}) {
   const el = h('div', { class: ['annonce', erreur && 'erreur'], role: erreur ? 'alert' : 'status' }, texte);
   zone.append(el);
   setTimeout(() => el.remove(), duree);
+  return el;
 }
 
 // Ouvre un dialogue modal et résout avec la valeur du bouton choisi ('' si fermé sans choisir).

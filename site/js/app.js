@@ -101,8 +101,9 @@ async function traiterInvitation(charge) {
 async function traiterLienCourt(ref) {
   history.replaceState(null, '', `${location.pathname}${location.search}#/accueil`);
   rendre({});
-  if (ref.ok) annoncer('Réception de la bibliothèque de formation…');
+  const attente = ref.ok ? annoncer('Réception de la bibliothèque de formation…', { duree: 15000 }) : null;
   const r = ref.ok ? await telechargerBibliotheque(ref.source) : ref;
+  attente?.remove();
   await recevoirBibliotheque(r, ref.ok ? ref.source : null);
 }
 
