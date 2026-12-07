@@ -22,6 +22,8 @@ Appli statique en français, pensée d'abord pour le téléphone, installable su
 | `tests/` | Tests Node sans dépendance (`*.test.mjs`) et tests navigateur (`e2e/`) |
 | `captures/` | Captures d'écran (390 × 844 clair et sombre, 1280 × 800) ; `captures/pleine-page/` reste en local |
 | `.github/workflows/pages.yml` | Publication automatique de `site/` sur GitHub Pages (inactive tant que rien n'est poussé) |
+| `cloudflare/` | Réglages Cloudflare Pages (`_redirects`, `_headers`, `404.html`) et `assembler.sh`, hors de `site/` |
+| `tools/verifier-deploiement.mjs` | Contrôle d'un site en ligne : en-têtes, 404, aucune injection, service worker, hors ligne |
 
 Le classeur et le cahier des charges (`spec/`, `SPEC.md`) restent **hors du dépôt** (`.gitignore`).
 
@@ -50,6 +52,35 @@ node tools/serveur.mjs        # puis ouvrir http://127.0.0.1:8027/
 Chaque nouvelle publication change l'empreinte du service worker : les leaders voient « Une nouvelle version de l'appli est prête » sur l'accueil (ou la reçoivent d'elle-même à la prochaine ouverture une fois l'appli fermée).
 
 La page porte `noindex,nofollow` : elle n'apparaît pas dans les moteurs de recherche, mais quiconque a l'adresse peut l'ouvrir (son propre dossier vide). Aucune donnée d'un leader ne transite par GitHub.
+
+## Publier sur Cloudflare Pages (offre gratuite)
+
+Le dossier `cloudflare/` contient les réglages propres à Cloudflare. Ils restent **hors de `site/`** : le service worker
+ne les met pas en cache et GitHub Pages ne les voit pas.
+
+| Fichier | Rôle |
+|---|---|
+| `cloudflare/_redirects` | **Indispensable.** Pages redirige `/index.html` vers `/` (308) ; le service worker met `./index.html` en cache et le sert à chaque navigation, et une réponse redirigée y provoque une erreur réseau (page blanche dès la 2e visite). La règle `/index.html / 200` le sert directement. |
+| `cloudflare/404.html` | Sans lui, Pages renvoie l'accueil en 200 pour toute adresse inconnue : un `b/<id>.json` retiré afficherait « illisible » au lieu de « introuvable ». |
+| `cloudflare/_headers` | Interdit l'affichage dans un cadre (`frame-ancestors`, que la CSP en `<meta>` ne peut pas porter), `noindex`, `no-referrer`. **Aucune règle de cache** : le défaut de Pages (`max-age=0, must-revalidate`) garde `sw.js` et `b/<id>.json` frais. |
+| `cloudflare/assembler.sh` | Copie `site/` et ces trois fichiers dans `dist/` (dossier publié). |
+
+Projet Pages relié au dépôt (Workers & Pages → Create → Pages → Connect to Git) :
+
+- Production branch : `main` ; Preview branch : *None* (pas de déploiement des autres branches).
+- Build command : `node --test tests/*.test.mjs && sh cloudflare/assembler.sh` (pas de mise en ligne si un test échoue).
+- Build output directory : `dist`. Variable d'environnement : `NODE_VERSION` = `22`.
+- Laisser **désactivé** : Web Analytics (onglet Metrics) et, si le domaine est une zone Cloudflare, Rocket Loader,
+  Email Address Obfuscation, Zaraz, Bot Fight Mode. Ils injectent du code dans la page.
+
+Vérifier ensuite le site réel (en-têtes, 404, aucune injection, service worker, hors ligne) :
+
+```sh
+node tools/verifier-deploiement.mjs https://<adresse>/ --biblio <identifiant>
+```
+
+Essai local avec l'émulateur officiel : `sh cloudflare/assembler.sh && npx wrangler pages dev dist`, puis le même script sur
+`http://127.0.0.1:8788/`.
 
 ## Fabriquer un lien d'invitation (bibliothèque de formation)
 

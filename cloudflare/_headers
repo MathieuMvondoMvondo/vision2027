@@ -1,0 +1,10 @@
+# Cloudflare Pages : en-têtes ajoutés à toutes les réponses. Aucune règle de cache ici, volontairement :
+# le défaut de Pages (max-age=0, must-revalidate) garde sw.js et b/<id>.json toujours frais.
+/*
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'
+  X-Robots-Tag: noindex, nofollow
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin
+  ! Access-Control-Allow-Origin

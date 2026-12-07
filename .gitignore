@@ -12,3 +12,7 @@ invitations/
 
 # Captures de contrôle : gardées en local, hors du dépôt public
 captures/
+
+# Cloudflare : dossier assemblé par cloudflare/assembler.sh et état local de wrangler
+dist/
+.wrangler/

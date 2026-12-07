@@ -1,0 +1,4 @@
+# Cloudflare Pages redirige /index.html vers / (308). Or le service worker met ./index.html en cache et le sert
+# pour chaque navigation : une réponse redirigée y provoque une erreur réseau (page blanche dès la 2e visite).
+# Cette règle sert /index.html directement, en 200, comme GitHub Pages.
+/index.html / 200
