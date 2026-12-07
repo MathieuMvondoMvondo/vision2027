@@ -20,6 +20,7 @@ import { join, resolve } from 'node:path';
 const args = process.argv.slice(2);
 const base = new URL(args[0] && !args[0].startsWith('--') ? args[0] : 'http://127.0.0.1:8788/');
 if (!base.pathname.endsWith('/')) base.pathname += '/';
+base.search = ''; base.hash = ''; // ni requête ni fragment : rien de l'adresse fournie au-delà du chemin n'est journalisé
 const opt = (n) => { const i = args.indexOf(n); return i > 0 ? args[i + 1] : undefined; };
 const SITE = resolve(opt('--site') || join(import.meta.dirname, '../site'));
 const biblio = opt('--biblio');
@@ -118,7 +119,7 @@ try {
     if (/status of 404/.test(m.text()) && lieu.endsWith(`/b/${ABSENT}.json`)) return; // seule 404 attendue
     erreurs.push(`${categorie(m.text())} @ ${resume(lieu)}`); // jamais le message brut (il peut citer une URL complète)
   });
-  page.on('pageerror', (e) => erreurs.push(`exception ${e.name || 'Error'}`));
+  page.on('pageerror', () => erreurs.push('exception de page'));
   const rendu = async () => page.evaluate(() => document.querySelectorAll('#onglets a, #onglets button').length > 0 && document.querySelector('main')?.innerText.trim().length > 20);
 
   await page.goto(base.href, { waitUntil: 'load' });
@@ -148,7 +149,7 @@ try {
   const r404 = await rep404;
   await page.waitForSelector('dialog[open]', { timeout: 10000 }).catch(() => {});
   const dlg = ((await page.evaluate(() => document.querySelector('dialog[open]')?.innerText)) || '').replace(/\s+/g, ' ');
-  ok('lien court inconnu : 404 du fichier, puis « introuvable » dans le dialogue', r404?.status() === 404 && /introuvable/i.test(dlg), `${r404 ? r404.status() : 'aucune requête'} — ${(dlg.match(/.{0,50}introuvable.{0,30}/i) || [dlg.slice(0, 80)])[0]}`);
+  ok('lien court inconnu : 404 du fichier, puis « introuvable » dans le dialogue', r404?.status() === 404 && /introuvable/i.test(dlg), `fichier : ${r404 ? r404.status() : 'aucune requête'} ; dialogue : ${/introuvable/i.test(dlg) ? '« introuvable » présent' : dlg ? 'autre message' : 'aucun dialogue'}`);
   ok('aucune erreur dans la console (hors 404 attendue)', erreurs.length === 0, erreurs.slice(0, 3).join(' | '));
 
   // Page 404 réelle, sans service worker : le style passe la CSP par hash et s'applique.
@@ -166,5 +167,5 @@ try {
   await nav.close();
 }
 const echecs = res.filter((r) => !r.ok);
-console.log(`\n${res.length - echecs.length}/${res.length} contrôles réussis sur ${base.href}`);
+console.log(`\n${res.length - echecs.length}/${res.length} contrôles réussis sur ${resume(base.href)}`);
 process.exit(echecs.length ? 1 : 0);

@@ -80,8 +80,9 @@ git switch main && git pull --ff-only \
   && node tools/verifier-deploiement.mjs https://<adresse du site>/ --biblio <identifiant>
 ```
 
-Une seule commande chaînée par `&&` : au premier échec (dépôt non propre, test rouge), rien n'est envoyé. `assembler.sh`
-efface `dist/` avant tout contrôle, donc un ancien `dist/` ne peut pas repartir.
+Une seule commande chaînée par `&&` : si une étape avant wrangler échoue (dépôt non propre, test rouge), rien n'est
+envoyé. `assembler.sh` efface `dist/` avant tout contrôle, donc un ancien `dist/` ne peut pas repartir. Le contrôle final
+vient après l'envoi : un échec n'annule pas la publication, il signale qu'il faut corriger et republier.
 
 Republier une bibliothèque (`site/b/<id>.json`) demande la même publication : sans elle, le site garde l'ancienne.
 
