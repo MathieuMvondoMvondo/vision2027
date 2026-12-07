@@ -12,11 +12,13 @@
 //     rechargement hors ligne, lien court inconnu → « introuvable » dans le dialogue et 404 du fichier observée,
 //     page 404 stylée sans erreur de CSP, aucune requête (page ou service worker) vers une autre origine.
 // Limites : n'ouvre pas de lien court valide (il faudrait la clé) ; ne mesure pas la fraîcheur d'un fichier remplacé.
+// L'émulateur local (wrangler pages dev) répond 502 sur _headers et _redirects : 2 échecs attendus en local seulement.
+// Essais négatifs du contrôle de cache : node tools/verifier-deploiement.mjs --essai-cache
 import { readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 
 const args = process.argv.slice(2);
-const base = new URL(args[0] || 'http://127.0.0.1:8788/');
+const base = new URL(args[0] && !args[0].startsWith('--') ? args[0] : 'http://127.0.0.1:8788/');
 if (!base.pathname.endsWith('/')) base.pathname += '/';
 const opt = (n) => { const i = args.indexOf(n); return i > 0 ? args[i + 1] : undefined; };
 const SITE = resolve(opt('--site') || join(import.meta.dirname, '../site'));
@@ -40,8 +42,26 @@ function cacheCourt(h) {
   const navigateur = d['no-store'] || d['no-cache'] || (d['max-age'] !== undefined && Number(d['max-age']) <= SEUIL);
   const partage = d['s-maxage'] === undefined || Number(d['s-maxage']) <= SEUIL;
   const cdn = ['cdn-cache-control', 'cloudflare-cdn-cache-control'].map((n) => [n, h.get(n)]).filter(([, v]) => v);
-  const cdnCourt = cdn.every(([, v]) => { const x = directives(v); return x['no-store'] || x['no-cache'] || x['private'] || (x['max-age'] !== undefined && Number(x['max-age']) <= SEUIL); });
+  const cdnCourt = cdn.every(([, v]) => {
+    const x = directives(v);
+    const court = x['no-store'] || x['no-cache'] || x['private'] || (x['max-age'] !== undefined && Number(x['max-age']) <= SEUIL);
+    return court && (x['s-maxage'] === undefined || Number(x['s-maxage']) <= SEUIL);
+  });
   return [navigateur && partage && cdnCourt, `cache-control: ${cc}${cdn.length ? ` ; ${cdn.map(([n, v]) => `${n}: ${v}`).join(' ; ')}` : ''}`];
+}
+if (args.includes('--essai-cache')) {
+  const cas = [
+    [{ 'cache-control': 'public, max-age=0, must-revalidate' }, true],
+    [{}, false],
+    [{ 'cache-control': 'max-age=0, s-maxage=86400' }, false],
+    [{ 'cache-control': 'max-age=0', 'cdn-cache-control': 'max-age=0, s-maxage=86400' }, false],
+    [{ 'cache-control': 'max-age=0', 'cloudflare-cdn-cache-control': 'max-age=0, s-maxage=3600' }, false],
+    [{ 'cache-control': 'max-age=0', 'cloudflare-cdn-cache-control': 'max-age=86400' }, false],
+    [{ 'cache-control': 'no-store' }, true],
+  ];
+  let ko = 0;
+  for (const [h, attendu] of cas) { const r = cacheCourt(new Headers(h))[0]; if (r !== attendu) ko++; console.log(`${r === attendu ? 'OK   ' : 'ÉCHEC'} ${JSON.stringify(h)} → ${r}`); }
+  process.exit(ko ? 1 : 0);
 }
 const enTetes = (nom, h) => {
   ok(`${nom} : X-Frame-Options DENY`, h.get('x-frame-options') === 'DENY', h.get('x-frame-options') || 'absent');
@@ -85,6 +105,7 @@ for (const f of ['_headers', '_redirects']) {
 const { chromium } = await import('./playwright.mjs');
 const nav = await chromium.launch();
 const autreOrigine = (u) => { if (/^(data|blob):/.test(u)) return false; try { return new URL(u).origin !== base.origin; } catch { return true; } };
+const categorie = (t) => (/Content Security Policy|Trusted Type/i.test(t) ? 'violation CSP' : /status of (\d{3})/.test(t) ? `réponse HTTP ${t.match(/status of (\d{3})/)[1]}` : /net::ERR_\w+/.test(t) ? t.match(/net::ERR_\w+/)[0] : 'erreur console');
 const resume = (u) => { try { const x = new URL(u); return `${x.origin}${x.pathname}`; } catch { return '(adresse illisible)'; } };
 try {
   const ctx = await nav.newContext({ viewport: { width: 390, height: 844 }, locale: 'fr-FR' });
@@ -95,9 +116,9 @@ try {
     if (m.type() !== 'error') return;
     const lieu = m.location()?.url || '';
     if (/status of 404/.test(m.text()) && lieu.endsWith(`/b/${ABSENT}.json`)) return; // seule 404 attendue
-    erreurs.push(`${m.text().slice(0, 140)} @ ${resume(lieu)}`);
+    erreurs.push(`${categorie(m.text())} @ ${resume(lieu)}`); // jamais le message brut (il peut citer une URL complète)
   });
-  page.on('pageerror', (e) => erreurs.push(`exception: ${e.message}`));
+  page.on('pageerror', (e) => erreurs.push(`exception ${e.name || 'Error'}`));
   const rendu = async () => page.evaluate(() => document.querySelectorAll('#onglets a, #onglets button').length > 0 && document.querySelector('main')?.innerText.trim().length > 20);
 
   await page.goto(base.href, { waitUntil: 'load' });
@@ -128,18 +149,19 @@ try {
   await page.waitForSelector('dialog[open]', { timeout: 10000 }).catch(() => {});
   const dlg = ((await page.evaluate(() => document.querySelector('dialog[open]')?.innerText)) || '').replace(/\s+/g, ' ');
   ok('lien court inconnu : 404 du fichier, puis « introuvable » dans le dialogue', r404?.status() === 404 && /introuvable/i.test(dlg), `${r404 ? r404.status() : 'aucune requête'} — ${(dlg.match(/.{0,50}introuvable.{0,30}/i) || [dlg.slice(0, 80)])[0]}`);
-  ok('aucune requête vers une autre origine (page et service worker)', externes.length === 0, externes.slice(0, 5).join(' '));
   ok('aucune erreur dans la console (hors 404 attendue)', erreurs.length === 0, erreurs.slice(0, 3).join(' | '));
 
   // Page 404 réelle, sans service worker : le style passe la CSP par hash et s'applique.
   const ctx2 = await nav.newContext({ serviceWorkers: 'block', viewport: { width: 390, height: 700 } });
+  ctx2.on('request', (r) => { if (autreOrigine(r.url())) externes.push(resume(r.url())); });
   const p2 = await ctx2.newPage();
   const err2 = [];
-  p2.on('console', (m) => { if (m.type() === 'error' && !/status of 404/.test(m.text())) err2.push(m.text().slice(0, 140)); });
+  p2.on('console', (m) => { if (m.type() === 'error' && !/status of 404/.test(m.text())) err2.push(categorie(m.text())); });
   const r2 = await p2.goto(new URL('./page-qui-nexiste-pas', base).href);
   const style = await p2.evaluate(() => { const a = document.querySelector('main a'); return a ? getComputedStyle(a).borderRadius : null; });
   ok('page 404 : 404, style appliqué (CSP par hash acceptée), aucune erreur', r2.status() === 404 && style && style !== '0px' && err2.length === 0, `${r2.status()} border-radius: ${style} ${err2.join(' | ')}`);
   await ctx2.close();
+  ok('aucune requête vers une autre origine (appli, service worker et page 404)', externes.length === 0, externes.slice(0, 5).join(' '));
 } finally {
   await nav.close();
 }

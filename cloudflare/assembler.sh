@@ -6,9 +6,11 @@
 # 2. Rejoue les tests, dont le test de confidentialité du dépôt : rien n'est assemblé s'ils échouent.
 # 3. Extrait site/ et cloudflare/ du commit (git archive) ; ajoute _headers, _redirects et 404.html à la racine.
 # 4. Écrit l'inventaire dist.sha256 À CÔTÉ de dist/ (dedans, il serait publié).
+# dist/ est effacé AVANT tout contrôle : après un refus ou un test rouge, il n'existe plus rien à envoyer.
 # Les fichiers de cloudflare/ restent hors de site/ : le service worker ne les met pas en cache et GitHub Pages ne les voit pas.
 set -eu
 cd "$(dirname "$0")/.."
+rm -rf dist dist.sha256
 git rev-parse --git-dir >/dev/null 2>&1 || { echo "assembler.sh : à lancer dans un clone Git (le contenu publié vient du commit)." >&2; exit 2; }
 sale=$(git status --porcelain --untracked-files=all)
 if [ -n "$sale" ]; then
@@ -17,7 +19,6 @@ if [ -n "$sale" ]; then
   exit 3
 fi
 node --test tests/*.test.mjs
-rm -rf dist dist.sha256
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 git archive HEAD site cloudflare | tar -x -C "$tmp"

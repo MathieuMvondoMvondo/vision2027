@@ -55,9 +55,10 @@ La page porte `noindex,nofollow` : elle n'apparaît pas dans les moteurs de rech
 
 ## Publier sur Cloudflare Pages (offre gratuite)
 
-En ligne : projet Pages **`vision2027`**, publié par **envoi direct** avec wrangler, sur un sous-domaine personnalisé
-(adresse et compte : notes de déploiement hors dépôt). Il répond aussi sur `https://vision2027.pages.dev/` : même contenu,
-autre origine, donc les dossiers des leaders ne passent pas d'une adresse à l'autre ; ne diffuser que l'adresse personnalisée.
+Projet Pages **`vision2027`**, publié par **envoi direct** avec wrangler, actif sur `https://vision2027.pages.dev/`.
+Adresse à diffuser : un sous-domaine personnalisé (adresse et compte dans les notes de déploiement hors dépôt), seulement
+après un contrôle réussi sur cette adresse. Les deux adresses sont deux origines : les dossiers des leaders ne passent pas
+de l'une à l'autre ; n'en diffuser qu'une.
 
 Le dossier `cloudflare/` contient les réglages propres à Cloudflare. Ils restent **hors de `site/`** : le service worker
 ne les met pas en cache et GitHub Pages ne les voit pas.
@@ -72,12 +73,15 @@ ne les met pas en cache et GitHub Pages ne les voit pas.
 Publier (sur une machine où wrangler est connecté au compte de Math) :
 
 ```sh
-git switch main && git pull --ff-only
-sh cloudflare/assembler.sh          # tests + dist/ tiré du commit ; s'arrête au moindre fichier non commité
-npx wrangler@4 pages deploy dist --project-name vision2027 --branch main \
-  --commit-hash "$(git rev-parse HEAD)" --commit-message "$(git log -1 --format=%s)"
-node tools/verifier-deploiement.mjs https://<adresse du site>/ --biblio <identifiant>
+git switch main && git pull --ff-only \
+  && sh cloudflare/assembler.sh \
+  && npx wrangler@4 pages deploy dist --project-name vision2027 --branch main \
+       --commit-hash "$(git rev-parse HEAD)" --commit-message "$(git log -1 --format=%s)" \
+  && node tools/verifier-deploiement.mjs https://<adresse du site>/ --biblio <identifiant>
 ```
+
+Une seule commande chaînée par `&&` : au premier échec (dépôt non propre, test rouge), rien n'est envoyé. `assembler.sh`
+efface `dist/` avant tout contrôle, donc un ancien `dist/` ne peut pas repartir.
 
 Republier une bibliothèque (`site/b/<id>.json`) demande la même publication : sans elle, le site garde l'ancienne.
 
@@ -90,7 +94,8 @@ Autre voie possible, pour un NOUVEAU projet seulement (Cloudflare ne convertit p
 `dist`, variable `NODE_VERSION` = `22`. Le dépôt peut alors être privé.
 
 Essai local avec l'émulateur officiel : `sh cloudflare/assembler.sh && npx wrangler pages dev dist`, puis le script de
-contrôle sur `http://127.0.0.1:8788/`.
+contrôle sur `http://127.0.0.1:8788/` (l'émulateur répond 502 sur `_headers` et `_redirects` : 2 échecs attendus en local,
+404 sur le vrai Pages).
 
 ## Fabriquer un lien d'invitation (bibliothèque de formation)
 
