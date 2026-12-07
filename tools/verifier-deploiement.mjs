@@ -18,7 +18,11 @@ import { readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 
 const args = process.argv.slice(2);
-const base = new URL(args[0] && !args[0].startsWith('--') ? args[0] : 'http://127.0.0.1:8788/');
+let base;
+try { base = new URL(args[0] && !args[0].startsWith('--') ? args[0] : 'http://127.0.0.1:8788/'); } catch {
+  console.error('adresse invalide'); // jamais l'adresse brute : elle peut porter une clé de lien court
+  process.exit(2);
+}
 if (!base.pathname.endsWith('/')) base.pathname += '/';
 base.search = ''; base.hash = ''; // ni requête ni fragment : rien de l'adresse fournie au-delà du chemin n'est journalisé
 const opt = (n) => { const i = args.indexOf(n); return i > 0 ? args[i + 1] : undefined; };
@@ -134,12 +138,12 @@ try {
     parSW = Boolean(rep?.fromServiceWorker());
     await page.waitForTimeout(800);
     recharge = await rendu();
-  } catch (e) { raison = e.message.split('\n')[0]; }
+  } catch (e) { raison = categorie(e.message); }
   ok('rechargement : navigation servie par le service worker, l’appli s’affiche', parSW && recharge, raison || `fromServiceWorker: ${parSW}`);
 
   await ctx.setOffline(true);
   let horsLigne = false; raison = '';
-  try { await page.reload({ waitUntil: 'load' }); await page.waitForTimeout(800); horsLigne = await rendu(); } catch (e) { raison = e.message.split('\n')[0]; }
+  try { await page.reload({ waitUntil: 'load' }); await page.waitForTimeout(800); horsLigne = await rendu(); } catch (e) { raison = categorie(e.message); }
   ok('hors ligne : l’appli s’affiche', horsLigne, raison);
   await ctx.setOffline(false);
 
@@ -148,8 +152,9 @@ try {
   await page.goto(`${base.href}#b=${ABSENT}.AAAAAAAAAAAAAAAAAAAAAA`, { waitUntil: 'load' });
   const r404 = await rep404;
   await page.waitForSelector('dialog[open]', { timeout: 10000 }).catch(() => {});
+  const dlgOuvert = await page.evaluate(() => Boolean(document.querySelector('dialog[open]')));
   const dlg = ((await page.evaluate(() => document.querySelector('dialog[open]')?.innerText)) || '').replace(/\s+/g, ' ');
-  ok('lien court inconnu : 404 du fichier, puis « introuvable » dans le dialogue', r404?.status() === 404 && /introuvable/i.test(dlg), `fichier : ${r404 ? r404.status() : 'aucune requête'} ; dialogue : ${/introuvable/i.test(dlg) ? '« introuvable » présent' : dlg ? 'autre message' : 'aucun dialogue'}`);
+  ok('lien court inconnu : 404 du fichier, puis « introuvable » dans le dialogue', r404?.status() === 404 && /introuvable/i.test(dlg), `fichier : ${r404 ? r404.status() : 'aucune requête'} ; dialogue : ${/introuvable/i.test(dlg) ? '« introuvable » présent' : dlgOuvert ? 'autre message' : 'aucun dialogue'}`);
   ok('aucune erreur dans la console (hors 404 attendue)', erreurs.length === 0, erreurs.slice(0, 3).join(' | '));
 
   // Page 404 réelle, sans service worker : le style passe la CSP par hash et s'applique.
@@ -160,7 +165,7 @@ try {
   p2.on('console', (m) => { if (m.type() === 'error' && !/status of 404/.test(m.text())) err2.push(categorie(m.text())); });
   const r2 = await p2.goto(new URL('./page-qui-nexiste-pas', base).href);
   const style = await p2.evaluate(() => { const a = document.querySelector('main a'); return a ? getComputedStyle(a).borderRadius : null; });
-  ok('page 404 : 404, style appliqué (CSP par hash acceptée), aucune erreur', r2.status() === 404 && style && style !== '0px' && err2.length === 0, `${r2.status()} border-radius: ${style} ${err2.join(' | ')}`);
+  ok('page 404 : 404, style appliqué (CSP par hash acceptée), aucune erreur', r2.status() === 404 && style && style !== '0px' && err2.length === 0, `${r2.status()} ; ${style && style !== '0px' ? 'style appliqué' : 'style absent'}${err2.length ? ` ; ${err2.join(' | ')}` : ''}`);
   await ctx2.close();
   ok('aucune requête vers une autre origine (appli, service worker et page 404)', externes.length === 0, externes.slice(0, 5).join(' '));
 } finally {
