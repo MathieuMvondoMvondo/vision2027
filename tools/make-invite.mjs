@@ -3,7 +3,7 @@
 //
 // Lien long (tout le contenu dans le lien) :
 //   node tools/make-invite.mjs <fichier.json> <adresse-de-base>
-//   node tools/make-invite.mjs tools/exemple-invitation.json https://ton-compte.github.io/vision2027/
+//   node tools/make-invite.mjs tools/exemple-invitation.json https://<adresse du site>/
 //
 // Lien court (recommandé pour WhatsApp) : la bibliothèque est chiffrée dans <dossier-site>/b/<identifiant>.json,
 // la clé ne figure que dans le lien. L'identifiant et la clé sont gardés à côté du fichier source
@@ -25,7 +25,7 @@ const dossierSite = iCourt >= 0 ? args[iCourt + 1] : null;
 const [fichier, base] = args.filter((_, i) => iCourt < 0 || (i !== iCourt && i !== iCourt + 1));
 if (!fichier || !base || (iCourt >= 0 && !dossierSite)) {
   console.error('Usage : node tools/make-invite.mjs <fichier.json> <adresse-de-base> [--court <dossier-site>]');
-  console.error('Exemple : node tools/make-invite.mjs tools/exemple-invitation.json https://ton-compte.github.io/vision2027/');
+  console.error('Exemple : node tools/make-invite.mjs tools/exemple-invitation.json https://<adresse du site>/');
   process.exit(2);
 }
 

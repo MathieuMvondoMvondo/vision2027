@@ -21,7 +21,7 @@ Appli statique en français, pensée d'abord pour le téléphone, installable su
 | `tools/libreoffice/parite.py` | Contrôle croisé avec le vrai classeur recalculé par LibreOffice |
 | `tests/` | Tests Node sans dépendance (`*.test.mjs`) et tests navigateur (`e2e/`) |
 | `captures/` | Captures d'écran (390 × 844 clair et sombre, 1280 × 800) ; `captures/pleine-page/` reste en local |
-| `.github/workflows/pages.yml` | Publication automatique de `site/` sur GitHub Pages (inactive tant que rien n'est poussé) |
+| `.github/workflows/tests.yml` | Rejoue les tests à chaque envoi sur GitHub (ne publie rien) |
 | `cloudflare/` | Réglages Cloudflare Pages (`_redirects`, `_headers`, `404.html`) et `assembler.sh`, hors de `site/` |
 | `tools/verifier-deploiement.mjs` | Contrôle d'un site en ligne : en-têtes, 404, aucune injection, service worker, hors ligne |
 
@@ -33,26 +33,6 @@ Le classeur et le cahier des charges (`spec/`, `SPEC.md`) restent **hors du dép
 node tools/serveur.mjs        # puis ouvrir http://127.0.0.1:8027/
 ```
 
-## Publier sur GitHub Pages
-
-À faire après relecture, une seule fois :
-
-1. Créer un dépôt **public** sur GitHub (par exemple `vision2027`), sans README.
-2. Dans ce dossier :
-   ```sh
-   node tools/version-sw.mjs          # à relancer après toute modification de site/
-   node --test tests/*.test.mjs       # doit afficher « fail 0 »
-   git remote add origin https://github.com/<compte>/vision2027.git
-   git push -u origin main
-   ```
-3. Sur GitHub : **Settings → Pages → Build and deployment → Source : GitHub Actions**.
-   Le workflow `pages.yml` rejoue les tests puis publie **uniquement** `site/`.
-4. L'adresse sera `https://<compte>.github.io/vision2027/`. C'est l'adresse de base des liens d'invitation.
-
-Chaque nouvelle publication change l'empreinte du service worker : les leaders voient « Une nouvelle version de l'appli est prête » sur l'accueil (ou la reçoivent d'elle-même à la prochaine ouverture une fois l'appli fermée).
-
-La page porte `noindex,nofollow` : elle n'apparaît pas dans les moteurs de recherche, mais quiconque a l'adresse peut l'ouvrir (son propre dossier vide). Aucune donnée d'un leader ne transite par GitHub.
-
 ## Publier sur Cloudflare Pages (offre gratuite)
 
 Projet Pages **`vision2027`**, publié par **envoi direct** avec wrangler, actif sur `https://vision2027.pages.dev/`.
@@ -60,8 +40,17 @@ Adresse à diffuser : un sous-domaine personnalisé (adresse et compte dans les 
 après un contrôle réussi sur cette adresse. Les deux adresses sont deux origines : les dossiers des leaders ne passent pas
 de l'une à l'autre ; n'en diffuser qu'une.
 
+GitHub Pages (`<compte>.github.io/vision2027/`) a servi jusqu'au 07/12/2026 ; il est coupé : une seule adresse, donc un
+seul dossier par leader. Le dépôt ne publie plus rien lui-même ; sa visibilité (public ou privé) est sans effet sur le site.
+
+Chaque nouvelle publication change l'empreinte du service worker : les leaders voient « Une nouvelle version de l'appli est
+prête » sur l'accueil (ou la reçoivent d'elle-même à la prochaine ouverture une fois l'appli fermée).
+
+La page porte `noindex,nofollow` : elle n'apparaît pas dans les moteurs de recherche, mais quiconque a l'adresse peut l'ouvrir
+(son propre dossier vide). Aucune donnée d'un leader ne transite par l'hébergeur.
+
 Le dossier `cloudflare/` contient les réglages propres à Cloudflare. Ils restent **hors de `site/`** : le service worker
-ne les met pas en cache et GitHub Pages ne les voit pas.
+ne les met pas en cache.
 
 | Fichier | Rôle |
 |---|---|
@@ -131,7 +120,7 @@ contrôle sur `http://127.0.0.1:8788/` (l'émulateur répond 502 sur `_headers` 
    - 60 modules au plus ; titres de 120 caractères au plus.
 2. Fabriquer le lien :
    ```sh
-   node tools/make-invite.mjs ~/invitations/berger.json https://<compte>.github.io/vision2027/
+   node tools/make-invite.mjs ~/invitations/berger.json https://<adresse du site>/
    ```
    Le fichier est validé avec exactement les mêmes règles que l'appli ; en cas d'erreur, rien n'est produit. Le lien s'affiche sur la sortie standard.
 3. Envoyer le lien au leader (WhatsApp). En l'ouvrant sur son téléphone, il voit « Bibliothèque de formation reçue de <prénom du mentor> » ; le fragment est aussitôt retiré de l'adresse. Un nouveau lien remplace la bibliothèque.
@@ -141,11 +130,11 @@ Les identifiants YouTube et Drive voyagent **dans le lien**, jamais dans le dép
 ### Lien court, mis à jour tout seul (recommandé pour WhatsApp)
 
 ```sh
-node tools/make-invite.mjs ~/invitations/berger.json https://<compte>.github.io/vision2027/ --court site
+node tools/make-invite.mjs ~/invitations/berger.json https://<adresse du site>/ --court site
 ```
 
-- La bibliothèque est chiffrée (AES-GCM, clé de 128 bits) dans `site/b/<identifiant>.json` : c'est ce fichier qu'on publie (commit + push). Le dépôt ne contient que du texte chiffré.
-- La clé n'existe que dans le lien (`…/vision2027/#b=<identifiant>.<clé>`, moins de 100 caractères) et dans `berger.cle.json`, écrit à côté du fichier source, **hors du dépôt** (`*.cle.json` est ignoré par Git ; l'outil refuse un fichier source placé dans le site).
+- La bibliothèque est chiffrée (AES-GCM, clé de 128 bits) dans `site/b/<identifiant>.json` : c'est ce fichier qu'on publie (commit, push, puis publication Cloudflare). Le dépôt ne contient que du texte chiffré.
+- La clé n'existe que dans le lien (`https://<adresse du site>/#b=<identifiant>.<clé>`, moins de 100 caractères) et dans `berger.cle.json`, écrit à côté du fichier source, **hors du dépôt** (`*.cle.json` est ignoré par Git ; l'outil refuse un fichier source placé dans le site).
 - Ajouter ou corriger un module : modifier `berger.json`, relancer la même commande, publier. **Le lien ne change pas** : à l'ouverture suivante (avec Internet), l'appli du leader relit la bibliothèque, la remplace et garde ses notes sur les modules dont l'`id` n'a pas changé.
 - Hors ligne, l'appli garde la dernière bibliothèque reçue. Une clé fausse ou un fichier retiré affichent un message clair, et rien n'est écrit.
 - Couper l'accès : supprimer `site/b/<identifiant>.json` et publier. Les leaders gardent la version déjà reçue (rien n'est effacé chez eux).
