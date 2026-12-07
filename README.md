@@ -55,6 +55,10 @@ La page porte `noindex,nofollow` : elle n'apparaît pas dans les moteurs de rech
 
 ## Publier sur Cloudflare Pages (offre gratuite)
 
+En ligne : projet Pages **`vision2027`**, publié par **envoi direct** avec wrangler, sur un sous-domaine personnalisé
+(adresse et compte : notes de déploiement hors dépôt). Il répond aussi sur `https://vision2027.pages.dev/` : même contenu,
+autre origine, donc les dossiers des leaders ne passent pas d'une adresse à l'autre ; ne diffuser que l'adresse personnalisée.
+
 Le dossier `cloudflare/` contient les réglages propres à Cloudflare. Ils restent **hors de `site/`** : le service worker
 ne les met pas en cache et GitHub Pages ne les voit pas.
 
@@ -63,24 +67,30 @@ ne les met pas en cache et GitHub Pages ne les voit pas.
 | `cloudflare/_redirects` | **Indispensable.** Pages redirige `/index.html` vers `/` (308) ; le service worker met `./index.html` en cache et le sert à chaque navigation, et une réponse redirigée y provoque une erreur réseau (page blanche dès la 2e visite). La règle `/index.html / 200` le sert directement. |
 | `cloudflare/404.html` | Sans lui, Pages renvoie l'accueil en 200 pour toute adresse inconnue : un `b/<id>.json` retiré afficherait « illisible » au lieu de « introuvable ». |
 | `cloudflare/_headers` | Interdit l'affichage dans un cadre (`frame-ancestors`, que la CSP en `<meta>` ne peut pas porter), `noindex`, `no-referrer`. **Aucune règle de cache** : le défaut de Pages (`max-age=0, must-revalidate`) garde `sw.js` et `b/<id>.json` frais. |
-| `cloudflare/assembler.sh` | Copie `site/` et ces trois fichiers dans `dist/` (dossier publié). |
+| `cloudflare/assembler.sh` | Refuse un dépôt avec des changements non commités ou des fichiers non suivis, rejoue les tests, puis extrait `site/` et ces trois fichiers **du commit** (`git archive`) dans `dist/`. Inventaire `dist.sha256` à côté. |
 
-Projet Pages relié au dépôt (Workers & Pages → Create → Pages → Connect to Git) :
-
-- Production branch : `main` ; Preview branch : *None* (pas de déploiement des autres branches).
-- Build command : `node --test tests/*.test.mjs && sh cloudflare/assembler.sh` (pas de mise en ligne si un test échoue).
-- Build output directory : `dist`. Variable d'environnement : `NODE_VERSION` = `22`.
-- Laisser **désactivé** : Web Analytics (onglet Metrics) et, si le domaine est une zone Cloudflare, Rocket Loader,
-  Email Address Obfuscation, Zaraz, Bot Fight Mode. Ils injectent du code dans la page.
-
-Vérifier ensuite le site réel (en-têtes, 404, aucune injection, service worker, hors ligne) :
+Publier (sur une machine où wrangler est connecté au compte de Math) :
 
 ```sh
-node tools/verifier-deploiement.mjs https://<adresse>/ --biblio <identifiant>
+git switch main && git pull --ff-only
+sh cloudflare/assembler.sh          # tests + dist/ tiré du commit ; s'arrête au moindre fichier non commité
+npx wrangler@4 pages deploy dist --project-name vision2027 --branch main \
+  --commit-hash "$(git rev-parse HEAD)" --commit-message "$(git log -1 --format=%s)"
+node tools/verifier-deploiement.mjs https://<adresse du site>/ --biblio <identifiant>
 ```
 
-Essai local avec l'émulateur officiel : `sh cloudflare/assembler.sh && npx wrangler pages dev dist`, puis le même script sur
-`http://127.0.0.1:8788/`.
+Republier une bibliothèque (`site/b/<id>.json`) demande la même publication : sans elle, le site garde l'ancienne.
+
+Réglages de la zone DNS à laisser **désactivés** (ils modifient les pages) : Web Analytics (Pages → Metrics,
+et Web Analytics de la zone), Rocket Loader, Email Address Obfuscation, Zaraz, Bot Fight Mode. Le script de contrôle compare
+index.html, sw.js et app.js octet pour octet : toute injection le fait échouer.
+
+Autre voie possible, pour un NOUVEAU projet seulement (Cloudflare ne convertit pas un projet en envoi direct en projet relié
+à Git) : Workers & Pages → Create → Pages → Connect to Git, branche `main`, build `sh cloudflare/assembler.sh`, dossier
+`dist`, variable `NODE_VERSION` = `22`. Le dépôt peut alors être privé.
+
+Essai local avec l'émulateur officiel : `sh cloudflare/assembler.sh && npx wrangler pages dev dist`, puis le script de
+contrôle sur `http://127.0.0.1:8788/`.
 
 ## Fabriquer un lien d'invitation (bibliothèque de formation)
 

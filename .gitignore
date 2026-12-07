@@ -15,4 +15,5 @@ captures/
 
 # Cloudflare : dossier assemblé par cloudflare/assembler.sh et état local de wrangler
 dist/
+dist.sha256
 .wrangler/
