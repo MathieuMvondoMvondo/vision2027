@@ -1,0 +1,4863 @@
+{
+ "format": 1,
+ "creeLe": "2027-01-09T19:12:00Z",
+ "premiereSaisie": "2027-01-09T19:14:00Z",
+ "derniereSauvegarde": "2027-04-02T18:30:00Z",
+ "fiche": {
+  "nom": "Josué Lemaire",
+  "numero": "L-07",
+  "role": "Responsable louange, groupe des jeunes",
+  "profession": "Technicien réseau",
+  "situation": "Marié, un enfant",
+  "telephone": "06 00 00 00 00",
+  "email": "josue.lemaire@example.com",
+  "mentor": "Marc Duval",
+  "redevabilite": "Thomas Bernard",
+  "debut": "2027-01-09",
+  "rythme": "Mensuel",
+  "jourHeure": "Samedi, 10 h",
+  "appel": "Conduire les jeunes à adorer Dieu en vérité et former ceux qui prendront la relève de la louange.",
+  "forces": "Fidélité, sens musical, écoute.",
+  "axesCroissance": "Discipline personnelle, gestion du budget, prise de parole.",
+  "contraintes": "Astreintes au travail une semaine sur quatre.",
+  "confidentialite": "Oui",
+  "autorisees": "Mon mentor uniquement.",
+  "notes": ""
+ },
+ "diagnostic": {
+  "notes": {
+   "departLeader": [
+    7,
+    5,
+    6.5,
+    6,
+    4.5,
+    5.5,
+    5.5,
+    5.5,
+    4,
+    4,
+    5.5,
+    5.5,
+    6.5,
+    7,
+    5,
+    6.5,
+    6,
+    4,
+    5,
+    5,
+    5,
+    5,
+    7.5,
+    6,
+    6,
+    7,
+    6,
+    6,
+    6.5,
+    6,
+    6,
+    5.5,
+    6,
+    8,
+    5,
+    5,
+    4.5,
+    5,
+    3.5,
+    3,
+    3.5,
+    6.5,
+    4.5,
+    4.5,
+    4.5,
+    6.5
+   ],
+   "departMentor": [
+    5,
+    4.5,
+    5.5,
+    6,
+    5.5,
+    5.5,
+    4,
+    4.5,
+    3.5,
+    4,
+    4.5,
+    5.5,
+    6,
+    5,
+    6,
+    5,
+    4,
+    3,
+    4,
+    3,
+    3,
+    6.5,
+    7,
+    5.5,
+    6,
+    6,
+    6,
+    5,
+    4.5,
+    5.5,
+    6.5,
+    6.5,
+    5,
+    7,
+    6,
+    6,
+    3,
+    4,
+    4.5,
+    4,
+    2.5,
+    3.5,
+    4,
+    4.5,
+    5,
+    4.5
+   ],
+   "juinLeader": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "juinMentor": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "decLeader": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "decMentor": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "cible": [
+   8,
+   8,
+   9,
+   8,
+   9,
+   8,
+   7,
+   8,
+   8,
+   7,
+   7,
+   9,
+   9,
+   9,
+   9,
+   8,
+   7,
+   7,
+   7,
+   7,
+   7,
+   9,
+   9,
+   9,
+   9,
+   9,
+   8,
+   8,
+   9,
+   9,
+   8,
+   10,
+   9,
+   10,
+   9,
+   9,
+   6,
+   7,
+   6,
+   7,
+   6,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "commentaire": [
+   "Régulier en semaine, irrégulier le week-end.",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "Pas de budget écrit pour l'instant.",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "priorite": [
+   "Haute",
+   "Haute",
+   "Veille",
+   "Haute",
+   "Moyenne",
+   "Veille",
+   "Moyenne",
+   "Haute",
+   "Moyenne"
+  ]
+ },
+ "vision": [
+  {
+   "vision": "Une vie de prière quotidienne et joyeuse, nourrie par la Parole.",
+   "indicateur": "6 matins de prière sur 7 en moyenne",
+   "commentaire": ""
+  },
+  {
+   "vision": "Rester calme sous pression et accueillir la critique sans me fermer.",
+   "indicateur": "Aucune réaction à chaud en réunion",
+   "commentaire": ""
+  },
+  {
+   "vision": "Lire et apprendre avec méthode.",
+   "indicateur": "8 livres lus et résumés",
+   "commentaire": ""
+  },
+  {
+   "vision": "Une équipe de louange autonome, avec deux relèves formées.",
+   "indicateur": "2 jeunes qui conduisent un temps de louange",
+   "commentaire": ""
+  },
+  {
+   "vision": "Passer la certification réseau.",
+   "indicateur": "Certification obtenue",
+   "commentaire": ""
+  },
+  {
+   "vision": "Progresser en anglais pour lire sans traduction.",
+   "indicateur": "Niveau B2 validé",
+   "commentaire": ""
+  },
+  {
+   "vision": "Un rendez-vous de couple chaque semaine, du temps vrai avec mon fils.",
+   "indicateur": "45 soirées de couple dans l'année",
+   "commentaire": ""
+  },
+  {
+   "vision": "Un budget tenu chaque mois et une épargne de précaution.",
+   "indicateur": "3 mois de dépenses épargnés",
+   "commentaire": ""
+  },
+  {
+   "vision": "Dormir 7 heures et bouger trois fois par semaine.",
+   "indicateur": "150 séances de sport",
+   "commentaire": ""
+  }
+ ],
+ "mois": [
+  {
+   "objectifs": [
+    [
+     {
+      "objectif": "Prier 30 min chaque matin",
+      "plan": "Réveil 6 h, carnet de prière",
+      "indicateur": "26 matins sur 30",
+      "echeance": "2027-01-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 5,
+      "commentaire": "Bon rythme en semaine, à renforcer le week-end."
+     },
+     {
+      "objectif": "Lire les Évangiles",
+      "plan": "Un chapitre par jour",
+      "indicateur": "4 Évangiles lus",
+      "echeance": "2027-01-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 5,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Jeûner un jour par mois",
+      "plan": "Premier lundi du mois",
+      "indicateur": "1 jour par mois",
+      "echeance": "2027-01-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Ne pas répondre à chaud",
+      "plan": "Attendre 24 h avant un message tendu",
+      "indicateur": "Aucun message regretté",
+      "echeance": "2027-01-31",
+      "statut": "En cours",
+      "avancement": 0.85,
+      "note": 3,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Demander un retour après chaque réunion",
+      "plan": "Question fixe à Thomas",
+      "indicateur": "1 retour par réunion",
+      "echeance": "2027-01-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Lire un livre par mois",
+      "plan": "20 minutes le soir",
+      "indicateur": "1 livre résumé",
+      "echeance": "2027-01-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Former deux relèves",
+      "plan": "Atelier un samedi sur deux",
+      "indicateur": "2 jeunes formés",
+      "echeance": "2027-01-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Préparer les répétitions à l'avance",
+      "plan": "Liste de chants le mercredi",
+      "indicateur": "Liste envoyée 3 jours avant",
+      "echeance": "2027-01-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 5,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Animer un temps de partage",
+      "plan": "Plan écrit, chrono",
+      "indicateur": "1 partage par mois",
+      "echeance": "2027-01-31",
+      "statut": "En cours",
+      "avancement": 0.8,
+      "note": 3,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Réviser la certification",
+      "plan": "3 sessions par semaine",
+      "indicateur": "Module validé",
+      "echeance": "2027-01-31",
+      "statut": "En retard",
+      "avancement": 0.5,
+      "note": 2,
+      "commentaire": "À reprendre avec Marc au prochain entretien."
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Anglais : 15 min par jour",
+      "plan": "Application et podcast",
+      "indicateur": "25 jours sur 30",
+      "echeance": "2027-01-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Soirée de couple chaque semaine",
+      "plan": "Le jeudi soir",
+      "indicateur": "4 soirées par mois",
+      "echeance": "2027-01-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 5,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Un samedi matin avec mon fils",
+      "plan": "Sortie au parc",
+      "indicateur": "4 sorties",
+      "echeance": "2027-01-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 5,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Écrire mon budget mensuel",
+      "plan": "Tableau le 1er du mois",
+      "indicateur": "Budget écrit et suivi",
+      "echeance": "2027-01-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Mettre 100 € de côté",
+      "plan": "Virement automatique",
+      "indicateur": "100 € épargnés",
+      "echeance": "2027-01-31",
+      "statut": "En retard",
+      "avancement": 0.75,
+      "note": 2,
+      "commentaire": "À reprendre avec Marc au prochain entretien."
+     },
+     {
+      "objectif": "Rembourser le crédit auto plus vite",
+      "plan": "50 € de plus par mois",
+      "indicateur": "Échéance anticipée",
+      "echeance": "2027-01-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Courir 3 fois par semaine",
+      "plan": "Lundi, mercredi, samedi",
+      "indicateur": "12 sorties",
+      "echeance": "2027-01-31",
+      "statut": "En cours",
+      "avancement": 0.6,
+      "note": 3,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Coucher avant 23 h",
+      "plan": "Écrans coupés à 22 h 30",
+      "indicateur": "5 soirs par semaine",
+      "echeance": "2027-01-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 5,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ]
+   ],
+   "bilan": {
+    "forts": "Prière du matin installée, budget écrit pour la première fois.",
+    "ameliorer": "Coucher trop tard le week-end.",
+    "engagements": "Couper les écrans à 22 h 30, préparer la liste de chants le mercredi."
+   }
+  },
+  {
+   "objectifs": [
+    [
+     {
+      "objectif": "Prier 30 min chaque matin",
+      "plan": "Réveil 6 h, carnet de prière",
+      "indicateur": "26 matins sur 30",
+      "echeance": "2027-02-28",
+      "statut": "En retard",
+      "avancement": 0.7,
+      "note": 2,
+      "commentaire": "À reprendre avec Marc au prochain entretien."
+     },
+     {
+      "objectif": "Lire les Évangiles",
+      "plan": "Un chapitre par jour",
+      "indicateur": "4 Évangiles lus",
+      "echeance": "2027-02-28",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Jeûner un jour par mois",
+      "plan": "Premier lundi du mois",
+      "indicateur": "1 jour par mois",
+      "echeance": "2027-02-28",
+      "statut": "En retard",
+      "avancement": 0.5,
+      "note": 2,
+      "commentaire": "À reprendre avec Marc au prochain entretien."
+     }
+    ],
+    [
+     {
+      "objectif": "Ne pas répondre à chaud",
+      "plan": "Attendre 24 h avant un message tendu",
+      "indicateur": "Aucun message regretté",
+      "echeance": "2027-02-28",
+      "statut": "En retard",
+      "avancement": 0.9,
+      "note": 2,
+      "commentaire": "À reprendre avec Marc au prochain entretien."
+     },
+     {
+      "objectif": "Demander un retour après chaque réunion",
+      "plan": "Question fixe à Thomas",
+      "indicateur": "1 retour par réunion",
+      "echeance": "2027-02-28",
+      "statut": "Non commencé",
+      "avancement": 0,
+      "note": 3,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Former deux relèves",
+      "plan": "Atelier un samedi sur deux",
+      "indicateur": "2 jeunes formés",
+      "echeance": "2027-02-28",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Préparer les répétitions à l'avance",
+      "plan": "Liste de chants le mercredi",
+      "indicateur": "Liste envoyée 3 jours avant",
+      "echeance": "2027-02-28",
+      "statut": "En cours",
+      "avancement": 0.55,
+      "note": 3,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Animer un temps de partage",
+      "plan": "Plan écrit, chrono",
+      "indicateur": "1 partage par mois",
+      "echeance": "2027-02-28",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 5,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Réviser la certification",
+      "plan": "3 sessions par semaine",
+      "indicateur": "Module validé",
+      "echeance": "2027-02-28",
+      "statut": "En retard",
+      "avancement": 0.65,
+      "note": 2,
+      "commentaire": "À reprendre avec Marc au prochain entretien."
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Soirée de couple chaque semaine",
+      "plan": "Le jeudi soir",
+      "indicateur": "4 soirées par mois",
+      "echeance": "2027-02-28",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 5,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Un samedi matin avec mon fils",
+      "plan": "Sortie au parc",
+      "indicateur": "4 sorties",
+      "echeance": "2027-02-28",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Écrire mon budget mensuel",
+      "plan": "Tableau le 1er du mois",
+      "indicateur": "Budget écrit et suivi",
+      "echeance": "2027-02-28",
+      "statut": "En retard",
+      "avancement": 0.4,
+      "note": 2,
+      "commentaire": "À reprendre avec Marc au prochain entretien."
+     },
+     {
+      "objectif": "Mettre 100 € de côté",
+      "plan": "Virement automatique",
+      "indicateur": "100 € épargnés",
+      "echeance": "2027-02-28",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 5,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Courir 3 fois par semaine",
+      "plan": "Lundi, mercredi, samedi",
+      "indicateur": "12 sorties",
+      "echeance": "2027-02-28",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Coucher avant 23 h",
+      "plan": "Écrans coupés à 22 h 30",
+      "indicateur": "5 soirs par semaine",
+      "echeance": "2027-02-28",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 5,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ]
+   ],
+   "bilan": {
+    "forts": "Deux jeunes motivés pour la relève.",
+    "ameliorer": "Semaine d'astreinte mal anticipée : sport et lecture abandonnés.",
+    "engagements": "Prévoir une version courte des habitudes pendant les astreintes."
+   }
+  },
+  {
+   "objectifs": [
+    [
+     {
+      "objectif": "Prier 30 min chaque matin",
+      "plan": "Réveil 6 h, carnet de prière",
+      "indicateur": "26 matins sur 30",
+      "echeance": "2027-03-31",
+      "statut": "En cours",
+      "avancement": 0.5,
+      "note": 3,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Lire les Évangiles",
+      "plan": "Un chapitre par jour",
+      "indicateur": "4 Évangiles lus",
+      "echeance": "2027-03-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Jeûner un jour par mois",
+      "plan": "Premier lundi du mois",
+      "indicateur": "1 jour par mois",
+      "echeance": "2027-03-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Ne pas répondre à chaud",
+      "plan": "Attendre 24 h avant un message tendu",
+      "indicateur": "Aucun message regretté",
+      "echeance": "2027-03-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 5,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Demander un retour après chaque réunion",
+      "plan": "Question fixe à Thomas",
+      "indicateur": "1 retour par réunion",
+      "echeance": "2027-03-31",
+      "statut": "En cours",
+      "avancement": 0.5,
+      "note": 3,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Lire un livre par mois",
+      "plan": "20 minutes le soir",
+      "indicateur": "1 livre résumé",
+      "echeance": "2027-03-31",
+      "statut": "En cours",
+      "avancement": 0.5,
+      "note": 3,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Former deux relèves",
+      "plan": "Atelier un samedi sur deux",
+      "indicateur": "2 jeunes formés",
+      "echeance": "2027-03-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Préparer les répétitions à l'avance",
+      "plan": "Liste de chants le mercredi",
+      "indicateur": "Liste envoyée 3 jours avant",
+      "echeance": "2027-03-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Animer un temps de partage",
+      "plan": "Plan écrit, chrono",
+      "indicateur": "1 partage par mois",
+      "echeance": "2027-03-31",
+      "statut": "En cours",
+      "avancement": 0.95,
+      "note": 3,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Réviser la certification",
+      "plan": "3 sessions par semaine",
+      "indicateur": "Module validé",
+      "echeance": "2027-03-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Anglais : 15 min par jour",
+      "plan": "Application et podcast",
+      "indicateur": "25 jours sur 30",
+      "echeance": "2027-03-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Soirée de couple chaque semaine",
+      "plan": "Le jeudi soir",
+      "indicateur": "4 soirées par mois",
+      "echeance": "2027-03-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 5,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Un samedi matin avec mon fils",
+      "plan": "Sortie au parc",
+      "indicateur": "4 sorties",
+      "echeance": "2027-03-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 5,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Écrire mon budget mensuel",
+      "plan": "Tableau le 1er du mois",
+      "indicateur": "Budget écrit et suivi",
+      "echeance": "2027-03-31",
+      "statut": "En cours",
+      "avancement": 0.6,
+      "note": 3,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Mettre 100 € de côté",
+      "plan": "Virement automatique",
+      "indicateur": "100 € épargnés",
+      "echeance": "2027-03-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Rembourser le crédit auto plus vite",
+      "plan": "50 € de plus par mois",
+      "indicateur": "Échéance anticipée",
+      "echeance": "2027-03-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 5,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Courir 3 fois par semaine",
+      "plan": "Lundi, mercredi, samedi",
+      "indicateur": "12 sorties",
+      "echeance": "2027-03-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Coucher avant 23 h",
+      "plan": "Écrans coupés à 22 h 30",
+      "indicateur": "5 soirs par semaine",
+      "echeance": "2027-03-31",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 5,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ]
+   ],
+   "bilan": {
+    "forts": "Reprise nette, premier temps de louange conduit par une relève.",
+    "ameliorer": "Épargne irrégulière.",
+    "engagements": "Virement automatique le 2 du mois."
+   }
+  },
+  {
+   "objectifs": [
+    [
+     {
+      "objectif": "Prier 30 min chaque matin",
+      "plan": "Réveil 6 h, carnet de prière",
+      "indicateur": "26 matins sur 30",
+      "echeance": "2027-04-30",
+      "statut": "En cours",
+      "avancement": 0.45,
+      "note": null,
+      "commentaire": "Tenu 11 matins sur 14 pour l'instant."
+     },
+     {
+      "objectif": "Lire les Évangiles",
+      "plan": "Un chapitre par jour",
+      "indicateur": "4 Évangiles lus",
+      "echeance": "2027-04-30",
+      "statut": "En cours",
+      "avancement": 0.25,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Jeûner un jour par mois",
+      "plan": "Premier lundi du mois",
+      "indicateur": "1 jour par mois",
+      "echeance": "2027-04-30",
+      "statut": "Non commencé",
+      "avancement": 0,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Ne pas répondre à chaud",
+      "plan": "Attendre 24 h avant un message tendu",
+      "indicateur": "Aucun message regretté",
+      "echeance": "2027-04-30",
+      "statut": "En cours",
+      "avancement": 0.25,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Demander un retour après chaque réunion",
+      "plan": "Question fixe à Thomas",
+      "indicateur": "1 retour par réunion",
+      "echeance": "2027-04-30",
+      "statut": "En cours",
+      "avancement": 0.2,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Former deux relèves",
+      "plan": "Atelier un samedi sur deux",
+      "indicateur": "2 jeunes formés",
+      "echeance": "2027-04-30",
+      "statut": "En cours",
+      "avancement": 0.45,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Préparer les répétitions à l'avance",
+      "plan": "Liste de chants le mercredi",
+      "indicateur": "Liste envoyée 3 jours avant",
+      "echeance": "2027-04-30",
+      "statut": "En cours",
+      "avancement": 0.45,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Animer un temps de partage",
+      "plan": "Plan écrit, chrono",
+      "indicateur": "1 partage par mois",
+      "echeance": "2027-04-30",
+      "statut": "En cours",
+      "avancement": 0.6,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Réviser la certification",
+      "plan": "3 sessions par semaine",
+      "indicateur": "Module validé",
+      "echeance": "2027-04-30",
+      "statut": "En cours",
+      "avancement": 0.7,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Anglais : 15 min par jour",
+      "plan": "Application et podcast",
+      "indicateur": "25 jours sur 30",
+      "echeance": "2027-04-30",
+      "statut": "En cours",
+      "avancement": 0.55,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Soirée de couple chaque semaine",
+      "plan": "Le jeudi soir",
+      "indicateur": "4 soirées par mois",
+      "echeance": "2027-04-30",
+      "statut": "En cours",
+      "avancement": 0.5,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Un samedi matin avec mon fils",
+      "plan": "Sortie au parc",
+      "indicateur": "4 sorties",
+      "echeance": "2027-04-30",
+      "statut": "En cours",
+      "avancement": 0.4,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Écrire mon budget mensuel",
+      "plan": "Tableau le 1er du mois",
+      "indicateur": "Budget écrit et suivi",
+      "echeance": "2027-04-30",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Mettre 100 € de côté",
+      "plan": "Virement automatique",
+      "indicateur": "100 € épargnés",
+      "echeance": "2027-04-30",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Rembourser le crédit auto plus vite",
+      "plan": "50 € de plus par mois",
+      "indicateur": "Échéance anticipée",
+      "echeance": "2027-04-30",
+      "statut": "En cours",
+      "avancement": 0.2,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "Courir 3 fois par semaine",
+      "plan": "Lundi, mercredi, samedi",
+      "indicateur": "12 sorties",
+      "echeance": "2027-04-30",
+      "statut": "Atteint",
+      "avancement": 1,
+      "note": 4,
+      "commentaire": ""
+     },
+     {
+      "objectif": "Coucher avant 23 h",
+      "plan": "Écrans coupés à 22 h 30",
+      "indicateur": "5 soirs par semaine",
+      "echeance": "2027-04-30",
+      "statut": "En cours",
+      "avancement": 0.7,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ]
+   ],
+   "bilan": {
+    "forts": "",
+    "ameliorer": "",
+    "engagements": ""
+   }
+  },
+  {
+   "objectifs": [
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ]
+   ],
+   "bilan": {
+    "forts": "",
+    "ameliorer": "",
+    "engagements": ""
+   }
+  },
+  {
+   "objectifs": [
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ]
+   ],
+   "bilan": {
+    "forts": "",
+    "ameliorer": "",
+    "engagements": ""
+   }
+  },
+  {
+   "objectifs": [
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ]
+   ],
+   "bilan": {
+    "forts": "",
+    "ameliorer": "",
+    "engagements": ""
+   }
+  },
+  {
+   "objectifs": [
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ]
+   ],
+   "bilan": {
+    "forts": "",
+    "ameliorer": "",
+    "engagements": ""
+   }
+  },
+  {
+   "objectifs": [
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ]
+   ],
+   "bilan": {
+    "forts": "",
+    "ameliorer": "",
+    "engagements": ""
+   }
+  },
+  {
+   "objectifs": [
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ]
+   ],
+   "bilan": {
+    "forts": "",
+    "ameliorer": "",
+    "engagements": ""
+   }
+  },
+  {
+   "objectifs": [
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ]
+   ],
+   "bilan": {
+    "forts": "",
+    "ameliorer": "",
+    "engagements": ""
+   }
+  },
+  {
+   "objectifs": [
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ],
+    [
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     },
+     {
+      "objectif": "",
+      "plan": "",
+      "indicateur": "",
+      "echeance": "",
+      "statut": "",
+      "avancement": null,
+      "note": null,
+      "commentaire": ""
+     }
+    ]
+   ],
+   "bilan": {
+    "forts": "",
+    "ameliorer": "",
+    "engagements": ""
+   }
+  }
+ ],
+ "habitudes": [
+  {
+   "id": "h1",
+   "nom": "Prier 30 minutes le matin",
+   "axe": "Spirituel",
+   "frequence": "6 fois par semaine",
+   "semaines": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": "h2",
+   "nom": "Lire la Bible (plan annuel)",
+   "axe": "Spirituel",
+   "frequence": "5 fois par semaine",
+   "semaines": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": "h3",
+   "nom": "Courir ou marcher vite",
+   "axe": "Hygiène de vie",
+   "frequence": "3 fois par semaine",
+   "semaines": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": "h4",
+   "nom": "Suivre mon budget",
+   "axe": "Finances",
+   "frequence": "1 fois par semaine",
+   "semaines": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": "h5",
+   "nom": "Appeler un jeune de l'équipe",
+   "axe": "Compétences ministères",
+   "frequence": "1 fois par semaine",
+   "semaines": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": "h6",
+   "nom": "Coucher avant 23 h",
+   "axe": "Hygiène de vie",
+   "frequence": "5 soirs par semaine",
+   "semaines": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "entretiens": [
+  {
+   "id": "e1",
+   "date": "2027-01-09",
+   "type": "Mensuel",
+   "format": "Présentiel",
+   "duree": 90,
+   "humeur": 4,
+   "sujets": "Fiche, diagnostic de départ et vision 2027.",
+   "difficultes": "Peur de ne pas tenir sur la durée.",
+   "decisions": "Trois axes en priorité haute pour le T1.",
+   "tenus": "Sans objet",
+   "prochain": "2027-02-13",
+   "notes": ""
+  },
+  {
+   "id": "e2",
+   "date": "2027-01-23",
+   "type": "Hebdomadaire",
+   "format": "Téléphone",
+   "duree": 20,
+   "humeur": 4,
+   "sujets": "Point rapide sur la prière du matin.",
+   "difficultes": "",
+   "decisions": "Garder le carnet de prière près du lit.",
+   "tenus": "Oui",
+   "prochain": "",
+   "notes": ""
+  },
+  {
+   "id": "e3",
+   "date": "2027-02-13",
+   "type": "Mensuel",
+   "format": "Présentiel",
+   "duree": 60,
+   "humeur": 3,
+   "sujets": "Bilan de janvier, objectifs de février.",
+   "difficultes": "Semaine d'astreinte, fatigue.",
+   "decisions": "Version courte des habitudes pendant l'astreinte.",
+   "tenus": "Partiellement",
+   "prochain": "2027-03-13",
+   "notes": "Penser à prendre des nouvelles de son père."
+  },
+  {
+   "id": "e4",
+   "date": "2027-03-13",
+   "type": "Mensuel",
+   "format": "Visio",
+   "duree": 55,
+   "humeur": 4,
+   "sujets": "Bilan de février, relève louange.",
+   "difficultes": "Budget pas tenu en février.",
+   "decisions": "Virement automatique d'épargne.",
+   "tenus": "Oui",
+   "prochain": "2027-03-30",
+   "notes": ""
+  },
+  {
+   "id": "e5",
+   "date": "2027-03-30",
+   "type": "Trimestriel",
+   "format": "Présentiel",
+   "duree": 75,
+   "humeur": 5,
+   "sujets": "Bilan du T1 et priorités du T2.",
+   "difficultes": "",
+   "decisions": "Finances et Ministères restent en priorité haute.",
+   "tenus": "Oui",
+   "prochain": "2027-04-10",
+   "notes": ""
+  },
+  {
+   "id": "e6",
+   "date": "2027-04-10",
+   "type": "Mensuel",
+   "format": "Présentiel",
+   "duree": 50,
+   "humeur": 4,
+   "sujets": "Bilan de mars, objectifs d'avril.",
+   "difficultes": "Coucher tardif.",
+   "decisions": "Écrans coupés à 22 h 30 en semaine.",
+   "tenus": "Partiellement",
+   "prochain": "2027-05-08",
+   "notes": ""
+  }
+ ],
+ "bilans": [
+  {
+   "axes": [
+    {
+     "priorite": "Haute",
+     "fonctionne": "Le carnet de prière.",
+     "ajuster": "Le week-end.",
+     "decision": "Poursuivre"
+    },
+    {
+     "priorite": "Moyenne",
+     "fonctionne": "La règle des 24 h.",
+     "ajuster": "",
+     "decision": "Poursuivre"
+    },
+    {
+     "priorite": "Veille",
+     "fonctionne": "",
+     "ajuster": "Lecture abandonnée en février.",
+     "decision": "Ajuster"
+    },
+    {
+     "priorite": "Haute",
+     "fonctionne": "Ateliers du samedi.",
+     "ajuster": "",
+     "decision": "Poursuivre"
+    },
+    {
+     "priorite": "Moyenne",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": "Poursuivre"
+    },
+    {
+     "priorite": "Veille",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": "Poursuivre"
+    },
+    {
+     "priorite": "Moyenne",
+     "fonctionne": "Le jeudi soir réservé.",
+     "ajuster": "",
+     "decision": "Poursuivre"
+    },
+    {
+     "priorite": "Haute",
+     "fonctionne": "Budget écrit.",
+     "ajuster": "Épargne irrégulière.",
+     "decision": "Ajuster"
+    },
+    {
+     "priorite": "Haute",
+     "fonctionne": "",
+     "ajuster": "Sommeil.",
+     "decision": "Nouvel objectif"
+    }
+   ],
+   "victoires": "Prière du matin installée ; première relève qui conduit la louange.",
+   "difficultes": "Février : astreinte et fatigue.",
+   "engagements": "Coucher avant 23 h ; épargne automatique ; deux ateliers relève par mois."
+  },
+  {
+   "axes": [
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    }
+   ],
+   "victoires": "",
+   "difficultes": "",
+   "engagements": ""
+  },
+  {
+   "axes": [
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    }
+   ],
+   "victoires": "",
+   "difficultes": "",
+   "engagements": ""
+  },
+  {
+   "axes": [
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    },
+    {
+     "priorite": "",
+     "fonctionne": "",
+     "ajuster": "",
+     "decision": ""
+    }
+   ],
+   "victoires": "",
+   "difficultes": "",
+   "engagements": ""
+  }
+ ],
+ "bilanAnnuel": {
+  "change": "",
+  "atteints": "",
+  "reprendre": "",
+  "lecons": "",
+  "decision": ""
+ },
+ "formation": {
+  "v": 1,
+  "mentor": "Ton mentor",
+  "groupe": "Groupe exemple",
+  "titre": "Formation exemple (fictive)",
+  "theme": "Cœur de berger : prendre soin des âmes",
+  "playlist": "PLexemple0000000000",
+  "modules": [
+   {
+    "id": "coeur-de-berger",
+    "t": "Cœur de berger",
+    "d": "2027-01-10",
+    "videos": [
+     [
+      "exemple0001",
+      "Partie 1",
+      95
+     ],
+     [
+      "exemple0002",
+      "Partie 2"
+     ]
+    ],
+    "note": "exemple-note-fictive-0001",
+    "moments": [
+     [
+      "Le berger connaît ses brebis",
+      0,
+      312
+     ],
+     [
+      "Les 3 besoins d'une âme",
+      1,
+      4350
+     ],
+     [
+      "Prier pour chacun par son nom",
+      1,
+      5120
+     ]
+    ]
+   },
+   {
+    "id": "prendre-soin-des-ames",
+    "t": "Prendre soin des âmes au quotidien",
+    "d": "2027-02-07",
+    "videos": [
+     [
+      "exemple0003",
+      "Enseignement",
+      60
+     ]
+    ],
+    "note": "exemple-note-fictive-0002",
+    "moments": [
+     [
+      "Écouter avant de conseiller",
+      0,
+      840
+     ],
+     [
+      "Visiter, appeler, écrire",
+      0,
+      1985
+     ]
+    ]
+   },
+   {
+    "id": "former-la-releve",
+    "t": "Former la relève",
+    "d": "2027-03-07",
+    "videos": [
+     [
+      "exemple0004",
+      "Partie 1"
+     ],
+     [
+      "exemple0005",
+      "Partie 2"
+     ],
+     [
+      "exemple0006",
+      "Questions"
+     ]
+    ],
+    "note": "",
+    "moments": []
+   },
+   {
+    "id": "gerer-son-temps",
+    "t": "Gérer son temps sans s'épuiser",
+    "d": "",
+    "videos": [
+     [
+      "exemple0007",
+      "Enseignement"
+     ]
+    ],
+    "note": "exemple-note-fictive-0004",
+    "moments": []
+   }
+  ],
+  "recuLe": "2027-01-10T09:00:00Z"
+ },
+ "progression": {
+  "coeur-de-berger": {
+   "statut": "Écouté",
+   "retiens": "Le berger connaît ses brebis par leur nom.",
+   "pratique": "Appeler un jeune de l'équipe chaque semaine.",
+   "date": "2027-01-17"
+  },
+  "prendre-soin-des-ames": {
+   "statut": "En cours",
+   "retiens": "Écouter avant de conseiller.",
+   "pratique": "",
+   "date": ""
+  }
+ },
+ "prefs": {
+  "theme": "system",
+  "astuceInstallFermee": true,
+  "rappelSauvegardeMasqueLe": null
+ }
+}

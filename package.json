@@ -1,0 +1,12 @@
+{
+  "name": "vision2027-leader",
+  "private": true,
+  "type": "module",
+  "description": "Vision 2027 — Mon dossier de croissance de leader (site statique, sans dépendance)",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "navigateur": "node tests/e2e/navigateur.mjs",
+    "captures": "node tests/e2e/captures.mjs",
+    "version-sw": "node tools/version-sw.mjs"
+  }
+}

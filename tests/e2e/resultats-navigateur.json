@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-07T08:02:31.939Z",
+ "reussies": 33,
+ "total": 33,
+ "resultats": [
+  {
+   "nom": "15 écrans + formulaire d’entretien : aucune erreur ni avertissement console",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "nom": "aucune requête vers un autre domaine (polices, CDN, statistiques)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "nom": "Trusted Types actif : une affectation innerHTML est bloquée par la page",
+   "ok": true,
+   "detail": "bloqué"
+  },
+  {
+   "nom": "saisie → rechargement : fiche, objectif, habitude cochée retrouvés",
+   "ok": true,
+   "detail": "nom=Élie Test, habitude=true, objectifs saisis en janvier=1, écran=Habitudes"
+  },
+  {
+   "nom": "clé de stockage versionnée « vision2027.v1 »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "nom": "console propre pendant la saisie",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "nom": "sauvegarde : fichier JSON daté, contenu identique au dossier",
+   "ok": true,
+   "detail": "vision2027-sauvegarde-2027-04-14.json"
+  },
+  {
+   "nom": "restauration : confirmation demandée avant d’écraser",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "nom": "restauration : dossier revenu à l’identique (comparaison JSON complète)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "nom": "restauration d’un fichier invalide : refus clair, dossier inchangé",
+   "ok": true,
+   "detail": "Restauration impossibleCe fichier ne peut pas être restauré : sauvegarde refusée (mois[0].objectifs[0][0].avancement : n"
+  },
+  {
+   "nom": "export CSV téléchargé avec les en-têtes du classeur",
+   "ok": true,
+   "detail": "vision2027-indicateurs-2027-04-14.csv"
+  },
+  {
+   "nom": "bilan du mois copié : sans la fiche ni les notes personnelles",
+   "ok": true,
+   "detail": "Vision 2027 : mon bilan d’avril 2027"
+  },
+  {
+   "nom": "impression : PDF A4 avec fiche, vision, diagnostic, mois en cours et bilans, sans la navigation",
+   "ok": true,
+   "detail": "8 pages"
+  },
+  {
+   "nom": "console propre (sauvegarde, restauration, export)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "nom": "invitation valide : « Bibliothèque de formation reçue de Ton mentor »",
+   "ok": true,
+   "detail": "Bibliothèque reçueBibliothèque de formation reçue de Ton mentor.4 modules, « Cœur de berge"
+  },
+  {
+   "nom": "invitation valide : fragment retiré de l’adresse (history.replaceState)",
+   "ok": true,
+   "detail": "#/formation"
+  },
+  {
+   "nom": "invitation valide : bibliothèque enregistrée dans le dossier local",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "nom": "thème affiché comme titre de l’onglet Formation",
+   "ok": true,
+   "detail": "Cœur de berger : prendre soin des âmes"
+  },
+  {
+   "nom": "5 moments clés cliquables, avec &t=<secondes>s",
+   "ok": true,
+   "detail": "5:12Le berger connaît ses brebisPartie 1 — 5:12 (Partie 1) | 1:12:30Les 3 besoins d’une âmePartie 2 — 1:12:30 (Partie 2) | 1:25:20Prier pour chacun par son nomPartie 2 — 1:25:20 (Partie 2) | 14:00Écouter avant de conseiller — 14:00 | 33:05Visiter, appeler, écrire — 33:05"
+  },
+  {
+   "nom": "moment clé lu « Les 3 besoins d’une âme — 1:12:30 (Partie 2) » par les lecteurs d’écran",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "nom": "vidéo avec début : …watch?v=exemple0001&list=…&t=95s",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "nom": "liens externes : nouvel onglet, rel=\"noopener noreferrer\", domaines YouTube/Drive seulement",
+   "ok": true,
+   "detail": "16 liens"
+  },
+  {
+   "nom": "nouveau lien : bibliothèque remplacée, progression gardée pour le même id seulement",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "nom": "console propre (invitation)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "nom": "5 invitations invalides refusées, message clair, dossier inchangé octet pour octet",
+   "ok": true,
+   "detail": "version 2:refusé, secondes hors bornes:refusé, 21 moments:refusé, base64 abîmé:refusé, JSON tronqué:refusé"
+  },
+  {
+   "nom": "console propre (invitations invalides)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "nom": "titre piège <img src=x onerror=alert(1)> affiché comme texte, aucune alerte, aucune balise créée",
+   "ok": true,
+   "detail": "h2=<img src=x onerror=alert(1)>, alertes=0, balises=0"
+  },
+  {
+   "nom": "hors ligne après une première visite : l’appli se charge depuis le cache",
+   "ok": true,
+   "detail": "vision2027-83e0cc2c3d4d → Bonjour Josué / Diagnostic"
+  },
+  {
+   "nom": "nouvelle version : bandeau « Mettre à jour », rechargement, ancien cache supprimé",
+   "ok": true,
+   "detail": "vision2027-83e0cc2c3d4d → vision2027-83e0cc2c3d4d-maj"
+  },
+  {
+   "nom": "console propre (hors ligne et mise à jour)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "nom": "tout effacer : refusé sans le mot EFFACER, puis effacé après la 2e confirmation",
+   "ok": true,
+   "detail": "h1=Bonjour"
+  },
+  {
+   "nom": "console propre (effacement)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "nom": "WebKit : 15 écrans sans erreur, saisie conservée après rechargement",
+   "ok": true,
+   "detail": "profession=Infirmier"
+  }
+ ]
+}

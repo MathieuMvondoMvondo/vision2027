@@ -1,0 +1,7 @@
+{
+  "v": 1,
+  "mentor": "Ton mentor",
+  "modules": [
+    { "id": "module-1", "t": "Module", "videos": [["exemple0001", "Partie 1", 90000]] }
+  ]
+}

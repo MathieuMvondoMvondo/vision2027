@@ -1,0 +1,45 @@
+{
+  "v": 1,
+  "mentor": "Ton mentor",
+  "groupe": "Groupe exemple",
+  "titre": "Formation exemple (fictive)",
+  "theme": "Cœur de berger : prendre soin des âmes",
+  "playlist": "PLexemple0000000000",
+  "modules": [
+    {
+      "id": "coeur-de-berger",
+      "t": "Cœur de berger",
+      "d": "2027-01-10",
+      "videos": [["exemple0001", "Partie 1", 95], ["exemple0002", "Partie 2"]],
+      "note": "exemple-note-fictive-0001",
+      "moments": [
+        ["Le berger connaît ses brebis", 0, 312],
+        ["Les 3 besoins d'une âme", 1, 4350],
+        ["Prier pour chacun par son nom", 1, 5120]
+      ]
+    },
+    {
+      "id": "prendre-soin-des-ames",
+      "t": "Prendre soin des âmes au quotidien",
+      "d": "2027-02-07",
+      "videos": [["exemple0003", "Enseignement", 60]],
+      "note": "exemple-note-fictive-0002",
+      "moments": [
+        ["Écouter avant de conseiller", 840],
+        ["Visiter, appeler, écrire", 1985]
+      ]
+    },
+    {
+      "id": "former-la-releve",
+      "t": "Former la relève",
+      "d": "2027-03-07",
+      "videos": [["exemple0004", "Partie 1"], ["exemple0005", "Partie 2"], ["exemple0006", "Questions"]]
+    },
+    {
+      "id": "gerer-son-temps",
+      "t": "Gérer son temps sans s'épuiser",
+      "videos": [["exemple0007", "Enseignement"]],
+      "note": "exemple-note-fictive-0004"
+    }
+  ]
+}

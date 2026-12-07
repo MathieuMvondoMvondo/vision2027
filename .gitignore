@@ -1,0 +1,12 @@
+# Dépendance locale des tests navigateur (copie de playwright-core, non publiée)
+.deps/
+# Documents source (classeur, cahier des charges) : restent hors du dépôt public
+spec/
+SPEC.md
+node_modules/
+*.log
+captures/pleine-page/
+invitations/
+
+# Captures de contrôle : gardées en local, hors du dépôt public
+captures/
