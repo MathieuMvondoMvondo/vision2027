@@ -100,7 +100,8 @@ export function ecranFormation() {
     pile.append(carte);
   }
   racine.append(pile);
-  racine.append(h('p', { class: 'discret section' }, 'Les vidéos et les notes s’ouvrent sur YouTube et Google Drive, dans un nouvel onglet. Un nouveau lien d’invitation remplace la bibliothèque mais garde tes notes sur les modules déjà reçus.'));
+  racine.append(h('p', { class: 'discret section' }, 'Les vidéos et les notes s’ouvrent sur YouTube et Google Drive, dans un nouvel onglet. Un nouveau lien d’invitation remplace la bibliothèque mais garde tes notes sur les modules déjà reçus.'
+    + (bib.source ? ' Quand ton mentor ajoute un enseignement, ta bibliothèque se met à jour toute seule à l’ouverture de l’appli (avec Internet).' : '')));
   return { titre: 'Formation', noeud: racine, retour: '#/plus' };
 }
 

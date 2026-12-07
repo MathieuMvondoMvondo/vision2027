@@ -422,10 +422,16 @@ function construireEtat(s) {
 
   if (s.formation !== undefined && s.formation !== null) {
     if (!estObjet(s.formation)) throw new Invalide('formation : objet attendu');
-    const { recuLe, ...bib } = s.formation;
+    const { recuLe, source, ...bib } = s.formation;
     const r = validerBibliotheque(bib);
     if (!r.ok) throw new Invalide(`formation : ${r.erreur}`);
     e.formation = { ...r.bibliotheque, recuLe: horodatage(recuLe, 'formation.recuLe') };
+    // Bibliothèque reçue par lien court : l'adresse du fichier chiffré et sa clé, pour la mise à jour automatique.
+    if (source !== undefined) {
+      if (!estObjet(source) || Object.keys(source).length !== 2 || typeof source.id !== 'string' || !SOURCE_ID.test(source.id)
+        || typeof source.cle !== 'string' || !SOURCE_CLE.test(source.cle)) throw new Invalide('formation.source : invalide');
+      e.formation.source = { id: source.id, cle: source.cle };
+    }
   }
 
   if (s.progression !== undefined) {
@@ -461,6 +467,9 @@ export const MODULE_ID = /^[a-z0-9-]{1,40}$/;
 export const VIDEO_ID = /^[A-Za-z0-9_-]{11}$/;
 export const PLAYLIST_ID = /^[A-Za-z0-9_-]{10,64}$/;
 export const DRIVE_ID = /^[A-Za-z0-9_-]{20,80}$/;
+// Lien court « #b=<identifiant>.<clé> » : fichier chiffré site/b/<identifiant>.json, clé AES 128 bits en base64url.
+export const SOURCE_ID = /^[a-z0-9]{6,16}$/;
+export const SOURCE_CLE = /^[A-Za-z0-9_-]{22}$/;
 
 function texteSimple(v, max, chemin, requis = false) {
   if (v === undefined || v === '') {

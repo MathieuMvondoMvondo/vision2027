@@ -7,6 +7,8 @@ node_modules/
 *.log
 captures/pleine-page/
 invitations/
+# Clés des liens courts (tools/make-invite.mjs --court) : jamais dans le dépôt
+*.cle.json
 
 # Captures de contrôle : gardées en local, hors du dépôt public
 captures/

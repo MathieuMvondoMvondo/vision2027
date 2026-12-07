@@ -23,7 +23,9 @@ function lister(dossier) {
 }
 
 export function calculer() {
-  const fichiers = lister(SITE).filter((p) => p !== SW && !p.endsWith('.map'));
+  // site/b/ (bibliothèques chiffrées des liens courts) n'entre ni dans le cache ni dans l'empreinte :
+  // republier une bibliothèque ne doit pas déclencher une mise à jour de l'appli.
+  const fichiers = lister(SITE).filter((p) => p !== SW && !p.endsWith('.map') && !relative(SITE, p).split(sep).join('/').startsWith('b/'));
   const hache = createHash('sha256');
   const chemins = [];
   for (const p of fichiers) {

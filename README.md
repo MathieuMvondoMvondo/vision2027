@@ -12,7 +12,8 @@ Appli statique en français, pensée d'abord pour le téléphone, installable su
 | Chemin | Rôle |
 |---|---|
 | `site/` | **Ce qui est publié** : `index.html`, `app.css`, `js/` (modules ES, sans étape de build), `sw.js`, `manifest.webmanifest`, `icons/` |
-| `tools/make-invite.mjs` | Fabrique un lien d'invitation (bibliothèque de formation) |
+| `tools/make-invite.mjs` | Fabrique un lien d'invitation (bibliothèque de formation) : long, ou court avec `--court` |
+| `site/b/` | Bibliothèques **chiffrées** des liens courts (la clé n'est que dans le lien) |
 | `tools/exemple-invitation.json` | Exemple **fictif** de bibliothèque |
 | `tools/version-sw.mjs` | Met à jour la version et la liste des fichiers du service worker |
 | `tools/serveur.mjs` | Petit serveur local pour essayer l'appli |
@@ -90,6 +91,18 @@ La page porte `noindex,nofollow` : elle n'apparaît pas dans les moteurs de rech
 
 Les identifiants YouTube et Drive voyagent **dans le lien**, jamais dans le dépôt : ne pas committer les fichiers d'invitation réels.
 
+### Lien court, mis à jour tout seul (recommandé pour WhatsApp)
+
+```sh
+node tools/make-invite.mjs ~/invitations/berger.json https://<compte>.github.io/vision2027/ --court site
+```
+
+- La bibliothèque est chiffrée (AES-GCM, clé de 128 bits) dans `site/b/<identifiant>.json` : c'est ce fichier qu'on publie (commit + push). Le dépôt ne contient que du texte chiffré.
+- La clé n'existe que dans le lien (`…/vision2027/#b=<identifiant>.<clé>`, moins de 100 caractères) et dans `berger.cle.json`, écrit à côté du fichier source, **hors du dépôt** (`*.cle.json` est ignoré par Git ; l'outil refuse un fichier source placé dans le site).
+- Ajouter ou corriger un module : modifier `berger.json`, relancer la même commande, publier. **Le lien ne change pas** : à l'ouverture suivante (avec Internet), l'appli du leader relit la bibliothèque, la remplace et garde ses notes sur les modules dont l'`id` n'a pas changé.
+- Hors ligne, l'appli garde la dernière bibliothèque reçue. Une clé fausse ou un fichier retiré affichent un message clair, et rien n'est écrit.
+- Couper l'accès : supprimer `site/b/<identifiant>.json` et publier. Les leaders gardent la version déjà reçue (rien n'est effacé chez eux).
+
 ## Sauvegarde (à expliquer aux leaders)
 
 - Tout est sur le téléphone du leader. **Sauvegarde et partage → Sauvegarder mon dossier** crée un fichier `vision2027-sauvegarde-AAAA-MM-JJ.json` (partage via la feuille de partage du téléphone, ou téléchargement). Un rappel discret apparaît après 30 jours sans sauvegarde.
@@ -103,6 +116,7 @@ Les identifiants YouTube et Drive voyagent **dans le lien**, jamais dans le dép
 ```sh
 node --test tests/*.test.mjs        # calculs, invitation, sauvegarde, garde-fous (Node 22, aucune dépendance)
 node tests/e2e/navigateur.mjs       # preuves dans Chromium et WebKit sans interface
+node tests/e2e/lien-court.mjs       # lien court : réception, mise à jour, mauvaise clé, hors ligne (Chromium)
 node tests/e2e/captures.mjs         # captures + audit (débordements, cibles tactiles, contrastes)
 ```
 

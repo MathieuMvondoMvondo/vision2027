@@ -5,7 +5,7 @@
 // Ne gère que les requêtes GET de la même origine ; les liens YouTube / Drive ne passent jamais par ici.
 
 // <version-sw> (généré par tools/version-sw.mjs : ne pas modifier à la main)
-const VERSION = 'vision2027-83e0cc2c3d4d';
+const VERSION = 'vision2027-34d1d83a3707';
 const FICHIERS = [
   './',
   './app.css',
@@ -65,6 +65,8 @@ self.addEventListener('fetch', (ev) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  // Bibliothèques chiffrées (lien court) : toujours lues sur le réseau, jamais mises en cache, pour suivre les mises à jour.
+  if (url.pathname.includes('/b/')) return;
   if (req.mode === 'navigate') {
     ev.respondWith((async () => {
       const c = await caches.open(VERSION);

@@ -2,7 +2,7 @@
 import { h, icone, logo } from './dom.js';
 import * as store from './store.js';
 import { etat, changer, oublierVivants, invalider } from './contexte.js';
-import { chargeDuFragment, decoderInvitation, appliquerBibliotheque } from './invite.js';
+import { chargeDuFragment, decoderInvitation, appliquerBibliotheque, referenceDuFragment, telechargerBibliotheque } from './invite.js';
 import { informer, annoncer } from './dialogues.js';
 import { appli, definirRouteur, appliquerTheme } from './app-etat.js';
 import { ecranAccueil } from './ecrans/accueil.js';
@@ -64,19 +64,21 @@ function lireRoute() {
   return { nom: ECRANS[nom] ? nom : 'accueil', params };
 }
 
-async function traiterInvitation(charge) {
-  const r = decoderInvitation(charge);
+async function recevoirBibliotheque(r, source = null) {
   // Le fragment est retiré de l'adresse dans tous les cas (rien ne reste dans l'historique).
   history.replaceState(null, '', `${location.pathname}${location.search}#/${r.ok ? 'formation' : 'accueil'}`);
   if (!r.ok) {
     rendre({});
-    await informer({
+    await informer(r.reseau ? {
+      titre: 'Pas de connexion',
+      texte: ['La bibliothèque de formation n’a pas pu être téléchargée.', 'Rien n’a été enregistré. Rouvre le lien de ton mentor quand tu auras Internet.'],
+    } : {
       titre: 'Lien d’invitation invalide',
       texte: [`Ce lien ne peut pas être lu : ${r.erreur}.`, 'Rien n’a été enregistré. Demande à ton mentor de te renvoyer le lien.'],
     });
     return;
   }
-  appliquerBibliotheque(etat(), r.bibliotheque, new Date().toISOString().replace(/\.\d{3}Z$/, 'Z'));
+  appliquerBibliotheque(etat(), r.bibliotheque, horodatageMaintenant(), source);
   changer();
   store.ecrireMaintenant();
   invalider();
@@ -89,9 +91,44 @@ async function traiterInvitation(charge) {
   });
 }
 
+const horodatageMaintenant = () => new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
+
+async function traiterInvitation(charge) {
+  await recevoirBibliotheque(decoderInvitation(charge));
+}
+
+// Lien court : la bibliothèque chiffrée est téléchargée sur le site, puis déchiffrée avec la clé du lien.
+async function traiterLienCourt(ref) {
+  history.replaceState(null, '', `${location.pathname}${location.search}#/accueil`);
+  rendre({});
+  if (ref.ok) annoncer('Réception de la bibliothèque de formation…');
+  const r = ref.ok ? await telechargerBibliotheque(ref.source) : ref;
+  await recevoirBibliotheque(r, ref.ok ? ref.source : null);
+}
+
+// À l'ouverture : si la bibliothèque vient d'un lien court, relire la version publiée (le mentor a pu ajouter un module).
+// Hors ligne, retirée ou illisible : on garde sans bruit celle qui est enregistrée.
+async function actualiserBibliotheque() {
+  const f = etat().formation;
+  if (!f?.source) return;
+  const r = await telechargerBibliotheque(f.source);
+  const actuelle = etat().formation;
+  if (!r.ok || !actuelle?.source || actuelle.source.id !== f.source.id) return;
+  const { recuLe, source, ...enregistree } = actuelle;
+  if (JSON.stringify(enregistree) === JSON.stringify(r.bibliotheque)) return;
+  appliquerBibliotheque(etat(), r.bibliotheque, horodatageMaintenant(), source);
+  changer();
+  store.ecrireMaintenant();
+  invalider();
+  rendre({ garderDefilement: true });
+  annoncer('Ta bibliothèque de formation vient d’être mise à jour par ton mentor.');
+}
+
 function rendre({ garderDefilement = false } = {}) {
   const charge = chargeDuFragment(location.hash);
   if (charge !== null) { traiterInvitation(charge); return; }
+  const ref = referenceDuFragment(location.hash);
+  if (ref !== null) { traiterLienCourt(ref); return; }
   const { nom, params } = lireRoute();
   oublierVivants();
   let ecran;
@@ -122,11 +159,13 @@ function demarrer() {
   addEventListener('scroll', () => entete.classList.toggle('defile', window.scrollY > 4), { passive: true });
   matchMedia('(display-mode: standalone)').addEventListener?.('change', () => rendre({ garderDefilement: true }));
   store.ecouter((ev) => { if (ev.type === 'erreur') annoncer('Enregistrement impossible : le stockage du navigateur est plein ou bloqué.', { erreur: true, duree: 6000 }); });
+  const lienRecu = chargeDuFragment(location.hash) !== null || referenceDuFragment(location.hash) !== null;
   rendre({});
   if (r.statut === 'illisible') {
     informer({ titre: 'Dossier illisible', texte: ['Les données enregistrées sur cet appareil n’ont pas pu être relues. Elles ont été mises de côté sans être effacées.', 'Tu peux restaurer ta dernière sauvegarde depuis « Sauvegarde et partage ».'] });
   }
   store.demanderPersistance();
+  if (!lienRecu) actualiserBibliotheque();
   addEventListener('beforeinstallprompt', (ev) => { ev.preventDefault(); appli.invitePrompt = ev; if (lireRoute().nom === 'accueil') rendre({ garderDefilement: true }); });
   addEventListener('storage', (ev) => { if (ev.key === 'vision2027.v1') { store.charger(); invalider(); appliquerTheme(); rendre({ garderDefilement: true }); } });
   enregistrerServiceWorker();
